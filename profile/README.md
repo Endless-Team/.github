@@ -51,6 +51,12 @@
 
 <h3 align="left">🛠️ Languages and Tools</h3>
 
+<!--
+  COME MODIFICARE LE ICONE:
+  Cambia la lista dopo "?i=" (ID separati da virgola, senza spazi).
+  Lista completa degli ID: https://github.com/tandpfun/skill-icons#icons-list
+  Opzioni: &perline=12 (icone per riga), &theme=dark oppure &theme=light
+-->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=androidstudio,arduino,bash,bootstrap,cpp,css,electron,figma,firebase,git,html,ai,java,js,linux,mongodb,mysql,nextjs,nodejs,ps,py,react,tailwind,vue&theme=dark&perline=12" alt="Languages and tools" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,arduino,bash,bootstrap,cpp,css,electron,figma,firebase,git,html,ai,java,js,linux,mongodb,mysql,nextjs,nodejs,ps,py,react,tailwind,tauri,vue&theme=dark&perline=12" alt="Languages and tools" />
 </p>
